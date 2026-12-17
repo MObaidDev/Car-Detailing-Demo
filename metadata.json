@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Detailing Islamabad",
+  "description": "Luxury automotive paint correction, self-healing PPF, ceramic coating, and interior restoration studio in Islamabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
